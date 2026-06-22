@@ -87,6 +87,7 @@ $vendorValues = json_encode(array_column($vendorData, 'total'));
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/jpeg" href="img/logo-pln.jpg">
 <title>Dashboard — Monitoring Kontrak PLN UID S2JB</title>
 
 <!-- Font Google: Plus Jakarta Sans (teks umum) & Sora (judul) -->
